@@ -1,12 +1,26 @@
-<p align="center"><img src="docs/media/logo.gif" width="100%" alt="Snipkit for Adobe Premiere Pro"></p>
+<p align="center"><img src="docs/media/logo.gif" width="100%" alt="Snipkit · Captions and highlights"></p>
 
 <p align="center">
-  <a href="https://github.com/MehdiMM/Snipkit/releases/latest/download/Snipkit-Setup.exe"><img src="docs/media/download.svg" height="46" alt="Download Snipkit for Windows"></a>
-  &nbsp;
-  <a href="CHANGELOG.md"><img src="docs/media/history.svg" height="46" alt="Read the changelog"></a>
+  <a href="https://github.com/MehdiMM/Snipkit/releases/download/desktop-v1.0.0/Snipkit-Desktop-Windows-x64-Setup.exe"><img src="docs/media/windows.png" width="30%" alt="Windows setup"></a>&nbsp;&nbsp;<a href="https://github.com/MehdiMM/Snipkit/releases/download/desktop-v1.0.0/Snipkit-Desktop-macOS.dmg"><img src="docs/media/mac.png" width="30%" alt="Mac installer"></a>&nbsp;&nbsp;<a href="https://github.com/MehdiMM/Snipkit/releases/download/v1.4.2/Snipkit-Setup.exe"><img src="docs/media/premiere.png" width="30%" alt="Premiere plugin"></a>
 </p>
 
-<p align="center"><b>Offline Persian and English captions for Premiere Pro</b><br>Windows x64 · Premiere Pro 24+ with CEP support · <a href="#english">English guide</a></p>
+<p align="center">
+  <a href="https://github.com/MehdiMM/Snipkit/releases/download/desktop-v1.0.0/Snipkit-Desktop-Windows-x64-Portable.zip"><img src="docs/media/windows-portable.png" width="30%" alt="Windows portable"></a>&nbsp;&nbsp;<a href="https://github.com/MehdiMM/Snipkit/releases/download/desktop-v1.0.0/Snipkit-Desktop-macOS-Portable.zip"><img src="docs/media/mac-portable.png" width="30%" alt="Mac portable"></a>&nbsp;&nbsp;<a href="CHANGELOG.md"><img src="docs/media/changes.png" width="30%" alt="Changelog"></a>
+</p>
+
+<p align="center"><b>Offline Persian and English captions</b><br>Windows x64 · macOS 13+ · Premiere Pro 24+ on Windows with CEP · <a href="#english">English guide</a></p>
+
+<div dir="rtl">
+
+### زیرنویس بساز، با پریمیر یا بدون پریمیر
+
+اگه می‌خوای مستقیم با خود ویدیو کار کنی، نسخه‌ی ویندوز یا مک رو از بالا بگیر. روی مک، فایل DMG رو باز کن و اسنیپ‌کیت رو بکش توی پوشه‌ی Applications. نصب نمی‌خوای؟ نسخه‌ی پرتابل رو کامل از حالت فشرده دربیار و اجراش کن. تنظیماتش موقتیه، پس قبل از بستن برنامه حتماً خروجی بگیر.
+
+ویدیوت رو باز کن، تعداد گوینده‌ها رو مشخص کن و رونوشت بساز. روی هر جمله بزن تا همون‌جا رو ببینی و متن رو درست کنی. آخرش می‌تونی فایل SRT بگیری یا ویدیو رو با زیرنویس ذخیره کنی. برای استوری هم کادر عمودی ۹:۱۶ داری که وسط تصویر رو نگه می‌داره.
+
+</div>
+
+<p align="center"><img src="docs/media/desktop.png" width="94%" alt="Snipkit Desktop in Persian"></p>
 
 <div dir="rtl">
 
@@ -14,7 +28,7 @@
 
 یه مصاحبه‌ی طولانی داری و نمی‌دونی کجاش برای ریلز خوبه؟ با اسنیپ‌کیت اول صدای ویدیو رو روی کامپیوتر خودت به متن تبدیل کن. بعد اگه خواستی، از هوش مصنوعی کمک بگیر تا قسمت‌های جذابش رو پیدا کنی. اسنیپ‌کیت اون تیکه‌ها رو روی تایم‌لاین علامت می‌زنه و تصمیم آخر برای برش با خودته.
 
-**<a href="https://github.com/MehdiMM/Snipkit/releases/latest/download/Snipkit-Setup.exe">دانلود برای ویندوز</a> · <a href="CHANGELOG.md">چی عوض شده؟</a>**
+**<a href="https://github.com/MehdiMM/Snipkit/releases/download/v1.4.2/Snipkit-Setup.exe">دانلود افزونه‌ی پریمیر برای ویندوز</a> · <a href="CHANGELOG.md">چی عوض شده؟</a>**
 
 #### چطوری راهش بندازم؟
 
@@ -42,11 +56,22 @@
 
 <a id="english"></a>
 
-## From interview to captions
+## Snipkit Desktop · Windows and Mac
+
+Open a recording, choose the spoken language and generate captions locally. Persian is the default. Click a line to hear it again, correct the text and save a dialogue-only SRT. For a captioned video, keep the original frame or choose **Story 9:16** for a center crop. Import highlight XML to review suggested ranges without cutting the recording.
+
+- **Windows x64** · Run Setup or extract the entire portable ZIP.
+- **Mac** · On Apple silicon or Intel with macOS 13+, open the DMG and drag Snipkit into Applications, or extract the portable ZIP. The installer artwork takes inspiration from [DMG Gallery](https://www.dmggallery.app/).
+- **Portable** · Save exports before quitting. Preferences reset each session.
+- **First launch** · Windows builds are unsigned. The Mac app is ad-hoc signed and has no Apple notarization. Your system may block launch. Tested on Apple silicon. Windows and Intel Mac execution remain unverified.
+
+[Desktop release and checksums](https://github.com/MehdiMM/Snipkit/releases/tag/desktop-v1.0.0) · [Desktop build guide](desktop/README.md)
+
+## Premiere Pro plugin · Windows
 
 Snipkit transcribes your active sequence on your PC. Review the conversation by speaker, click a line to move the playhead, then add a subtitle track or export an SRT. The viewer sees **only the words people say**. Speaker numbers stay in the editor.
 
-1. **[Download the Windows installer](https://github.com/MehdiMM/Snipkit/releases/latest/download/Snipkit-Setup.exe)**, close Premiere and run it. The installer replaces matching Snipkit panels for your Windows user. It checks the new files before discarding the backup.
+1. **[Download the Premiere plugin](https://github.com/MehdiMM/Snipkit/releases/download/v1.4.2/Snipkit-Setup.exe)**, close Premiere and run it. The installer replaces matching Snipkit panels for your Windows user. It checks the new files before discarding the backup.
 2. Open **Window → Extensions → Snipkit**. Click **EN** to switch the interface. Select the spoken language separately.
 3. Choose 1–12 speakers, or press minus below 1 for **Auto**. Click **Generate transcript**. For better results, mute music first and check short or overlapping replies. You can also import an SRT.
 4. Choose **Save SRT** or **Add captions to timeline**. Keep the generated **Snipkit Captions** folder with the project. Unsaved projects use Documents. Turn off speaker colors in Settings for plain SRT text. Some players ignore color tags.
@@ -69,4 +94,4 @@ Import the returned Snipkit XML, or paste it into the panel. Preview the suggest
 - External AI chats are optional. The prompt includes all dialogue, timing and any topic you enter. Review it before sharing.
 - The images show the actual panel with sample dialogue and a simulated Premiere host. Windows Premiere integration still needs live verification. Try a copy of your project first. The Windows executable is unsigned.
 
-[Get the latest release](https://github.com/MehdiMM/Snipkit/releases/latest) · [Version history](CHANGELOG.md) · [Build and test](docs/BUILD.md) · [Third-party notices](panel/licenses/NOTICE.txt) · [Report an issue](https://github.com/MehdiMM/Snipkit/issues)
+[All releases](https://github.com/MehdiMM/Snipkit/releases) · [Version history](CHANGELOG.md) · [Build and test](docs/BUILD.md) · [Third-party notices](panel/licenses/NOTICE.txt) · [Report an issue](https://github.com/MehdiMM/Snipkit/issues)

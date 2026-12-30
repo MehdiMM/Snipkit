@@ -1,8 +1,20 @@
 # Snipkit changelog
 
-[Download the latest Windows installer](https://github.com/MehdiMM/Snipkit/releases/latest/download/Snipkit-Setup.exe) · [Back to the guide](README.md)
+[Download the Premiere plugin](https://github.com/MehdiMM/Snipkit/releases/download/v1.4.2/Snipkit-Setup.exe) · [Back to the guide](README.md)
 
 Versions before 1.4.2 were shared as local builds. This history records those builds as well as the first public GitHub release.
+
+## [Desktop 1.0.0](https://github.com/MehdiMM/Snipkit/releases/tag/desktop-v1.0.0) · Windows and macOS
+
+- Added standalone installers and portable ZIPs for Windows x64 and Mac (Apple silicon and Intel).
+- Added local captions, speaker colors, editable transcripts, SRT export and highlight XML playback markers.
+- Added captioned video export with original framing or a centered 9:16 crop.
+
+<div dir="rtl">
+
+حالا بدون پریمیر هم می‌تونی روی مک و ویندوز زیرنویس بسازی، قسمت‌های جذاب ویدیو رو علامت بزنی و خروجی استوری بگیری. هر دو نسخه پرتابل هم دارن.
+
+</div>
 
 ## 1.4.2 · Dialogue-only captions
 

@@ -1,6 +1,6 @@
 # Building Snipkit
 
-The Windows installer embeds a complete, signed CEP panel. Keep signing keys outside the repository. End users only need [Snipkit-Setup.exe](https://github.com/MehdiMM/Snipkit/releases/latest/download/Snipkit-Setup.exe).
+The Windows installer embeds a complete, signed CEP panel. Keep signing keys outside the repository. End users only need [Snipkit-Setup.exe](https://github.com/MehdiMM/Snipkit/releases/download/v1.4.2/Snipkit-Setup.exe).
 
 ## Panel
 
