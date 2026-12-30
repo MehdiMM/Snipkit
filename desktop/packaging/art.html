@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(../../panel/assets/inter.woff2)}
+@font-face{font-family:Vazir;src:url(../../panel/assets/vazirmatn.woff2)}
+*{box-sizing:border-box}
+body{margin:0;width:720px;height:436px;position:relative;overflow:hidden;text-align:center;background:radial-gradient(ellipse at 2% 94%,#dafa8266,transparent 58%),radial-gradient(ellipse at 98% 0%,#d4c3f988,transparent 51%),#f6f7f1;color:#19191d;font:16px Inter}
+body:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#30332225 .84px,transparent 1px);background-size:18px 18px;mask-image:radial-gradient(ellipse at center,#0002,#000)}
+main{position:absolute;width:100%;top:46px}
+h1{font-size:38px;letter-spacing:-1.9px;line-height:1.2;font-weight:770;margin:0}
+p{font-size:18px;letter-spacing:-.55px;margin:10px auto 0;color:#43443f;font-weight:510}
+footer{position:absolute;bottom:40px;width:100%;font:520 17px Vazir;color:#373a31;direction:rtl}
+svg{display:block}
+kbd{--fill:#d7ff40;--dark:#a7cb17;position:absolute;width:110px;height:110px;border-radius:26%;background:linear-gradient(160deg,#ffffff88,transparent 48%),var(--fill);box-shadow:inset 2px 3px 4px #ffffffed,inset -2px -3px 5px #0001,0 6px 0 var(--dark),0 10px 0 -1px var(--dark),0 18px 17px -2px #20271635;display:grid;place-items:center}
+kbd svg{width:60%;height:60%}
+kbd.a{left:-25px;top:-21px;transform:rotate(-19deg)}
+kbd.b{right:-26px;bottom:-14px;transform:rotate(21deg);--fill:#222329;--dark:#111216;color:#d7ff40}
+kbd.c{right:26px;top:-30px;width:91px;height:91px;transform:rotate(23deg);--fill:#bda8ff;--dark:#9580d5;font:800 31px Inter;letter-spacing:-2px;padding-top:12px}
+kbd.d{left:54px;bottom:-38px;transform:rotate(-11deg);--fill:#f4f4ef;--dark:#cacbc4;width:93px;height:93px;font:700 29px Inter;padding-bottom:19px}
+#arrow{position:absolute;top:192px;left:267px}
+#bars{height:80px;position:absolute;top:188px;left:285px;display:flex;gap:4px;align-items:center}
+#bars i{width:4px;background:#28292d;border-radius:4px}
+</style>
+<main><h1>Snipkit</h1><p>Drag Snipkit to Applications</p></main>
+<kbd class="a"><svg viewBox="0 0 64 64" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M7 26v12m12-21v30m13-40v50m13-35v20m12-16v12"/></svg></kbd>
+<kbd class="b"><svg viewBox="0 0 64 64"><path d="M16 13Q16 5 24 10L55 28Q62 32 55 36L24 54Q16 59 16 51Z" fill="currentColor"/></svg></kbd>
+<kbd class="c">CC</kbd><kbd class="d">⌘</kbd>
+<div id="bars"></div>
+<svg id="arrow" width="188" height="72" viewBox="0 0 188 72"><path d="M137 36h38m-14-14 14 14-14 14" stroke="#262629" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<footer>برای نصب، اسنیپ‌کیت رو به پوشهٔ برنامه‌ها بکش.</footer>
+<script>
+document.getElementById('bars').innerHTML=[5,10,19,14,32,55,33,24,44,21,13,22,11,5].map(h=>'<i style="height:'+h+'px"></i>').join('')
+</script>

@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=path.dirname(fileURLToPath(import.meta.url)),target=path.resolve(process.argv[2]||'staged');
+const shared=path.join(root,'../panel');
+const copy=(source,dest)=>fs.cpSync(source,path.join(target,dest),{recursive:true});
+copy(path.join(root,'app'),'');
+for(const file of ['assets','engine','strings.js','style.css','licenses']) copy(path.join(shared,file),file);
+const deps=process.env.SNIPKIT_LIBS||path.join(root,'node_modules');
+copy(path.join(deps,'mediabunny/dist/bundles/mediabunny.min.mjs'),'media.mjs');
+copy(path.join(deps,'mediabunny/LICENSE'),'licenses/Mediabunny.txt');
+const code=fs.readFileSync(path.join(shared,'app.js'),'utf8');
+if(!code.includes('if(Host){\n  render();refresh()'))throw Error('Panel entry changed');
+fs.writeFileSync(path.join(target,'app.js'),"const Host=null;\n"+code.slice(0,code.indexOf('if(Host){\n  render();refresh()')));
+fs.writeFileSync(path.join(target,'licenses/Media-source.txt'),'Mediabunny 1.66.8 • MPL 2.0\nhttps://registry.npmjs.org/mediabunny/-/mediabunny-1.66.8.tgz\nUnmodified mediabunny.min.mjs from the distribution.\n');

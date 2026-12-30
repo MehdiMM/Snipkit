@@ -9,3 +9,10 @@ panel/META-INF/
 panel/mimetype
 node_modules/
 .env*
+desktop/staged/
+desktop/dist/
+desktop/portable/
+desktop/icons/
+desktop/*.zip
+desktop/*.dmg
+desktop/installed-files.nsh
