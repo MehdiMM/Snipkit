@@ -1,0 +1,21 @@
+Snipkit 1.4.2 for Windows • third-party components
+
+TinyASR by dkaraush and contributors
+https://github.com/dkaraush/tinyasr
+Source revision c2e03f26442ab2e4b9e14c3919a85eede2f86d84
+The standard WebAssembly binary and English/Persian model are encoded as
+base64 in engine/models.js. Apache License 2.0, see TinyASR.txt.
+The upstream project credits YODAS v3, https://huggingface.co/datasets/espnet/yodas3
+and Silero VAD. The bundled Silero VAD model uses the MIT license in Silero.txt.
+
+Hugeicons Free https://hugeicons.com/ • MIT, see Hugeicons.txt.
+Lobe Icons https://github.com/lobehub/lobe-icons • MIT, see Lobe.txt.
+All provider names and marks belong to their respective owners.
+Inter and Vazirmatn via Fontsource • SIL OFL, see inter.txt and vazirmatn.txt.
+
+CAM++ speaker embedding model from 3D-Speaker, Alibaba, Apache-2.0.
+https://github.com/modelscope/3D-Speaker
+https://www.modelscope.cn/models/iic/speech_campplus_sv_en_voxceleb_16k
+ONNX export from k2-fsa/sherpa-onnx, speaker-recongition-models release.
+The binary is stored in base64 form. Apache 2.0 text in TinyASR.txt.
+ONNX Runtime Web 1.18.0, Microsoft, MIT. See ONNX.txt and ONNX-ThirdParty.txt.

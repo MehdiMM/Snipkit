@@ -1,0 +1,6 @@
+* text=auto
+panel/engine/models.js binary
+panel/engine/voices.js binary
+*.gif binary
+*.png binary
+*.woff2 binary

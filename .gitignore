@@ -1,0 +1,11 @@
+.DS_Store
+*.p12
+*.pfx
+*.pem
+*.key
+*.zxp
+*.exe
+panel/META-INF/
+panel/mimetype
+node_modules/
+.env*
