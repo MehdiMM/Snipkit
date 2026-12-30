@@ -1,0 +1,59 @@
+1
+00:00:00,500 --> 00:00:04,200
+<font color="#BB9BFF">What changed when you stopped chasing the perfect shot?</font>
+
+2
+00:00:04,550 --> 00:00:08,750
+<font color="#59DFC7">I finally started making films that felt like me.</font>
+
+3
+00:00:09,030 --> 00:00:13,200
+<font color="#59DFC7">My first documentary was shot on a borrowed phone.</font>
+
+4
+00:00:13,600 --> 00:00:17,500
+<font color="#BB9BFF">And that was the one that got into the festival?</font>
+
+5
+00:00:17,900 --> 00:00:21,800
+<font color="#59DFC7">Yeah. The one I almost deleted.</font>
+
+6
+00:00:22,600 --> 00:00:26,700
+<font color="#59DFC7">I had ten minutes of footage and no budget.</font>
+
+7
+00:00:27,100 --> 00:00:31,100
+<font color="#BB9BFF">How did you decide what to keep?</font>
+
+8
+00:00:31,800 --> 00:00:36,900
+<font color="#59DFC7">I turned off the picture and just listened.</font>
+
+9
+00:00:37,600 --> 00:00:41,400
+<font color="#59DFC7">If a voice made me lean in, I kept that bit.</font>
+
+10
+00:00:42,300 --> 00:00:46,700
+<font color="#BB9BFF">So sound came before the visuals?</font>
+
+11
+00:00:47,200 --> 00:00:51,200
+<font color="#59DFC7">Every time. A beautiful frame buys you a second.</font>
+
+12
+00:00:52,000 --> 00:00:55,700
+<font color="#59DFC7">A good story buys you the whole film.</font>
+
+13
+00:00:56,800 --> 00:01:00,600
+<font color="#BB9BFF">What would you tell someone starting today?</font>
+
+14
+00:01:01,300 --> 00:01:04,900
+<font color="#59DFC7">Pick up whatever camera you have.</font>
+
+15
+00:01:05,700 --> 00:01:09,000
+<font color="#59DFC7">Go find one person worth listening to.</font>
